@@ -1,6 +1,6 @@
 # 灯籠の都(仮題)画像生成の指示
 
-版:2026-12-27 19:30
+版:2026-12-28 09:30
 
 監修役のAIが画像を作るときの共通ルールと、キャラクターシートの指示文。設定は [settei.md](./settei.md) と [characters.md](./characters.md) を優先する。
 
@@ -107,7 +107,7 @@ separate close-ups of items only: the katana in its black scabbard, and a conven
 **2026-10-28 改訂**。ツグミ・九郎のシート作りで分かったことを反映した。絵師殿の新しいチャットで使い、他のキャラの画像は添付しない。
 
 改訂の要点:
-- 「丸眼鏡の皮肉屋の事務員」はよくある型なので、シオンだけの目印を足した(案):**まとめ髪に、飾りのないまっすぐな木の簪を1本挿している**(12/27)、**袖に事務用の黒い袖カバー**、**右手の指先に墨の汚れ**
+- 「丸眼鏡の皮肉屋の事務員」はよくある型なので、シオンだけの目印を足した(案):**まとめ髪に、黒塗りに小さな朱の玉が1つ付いた、まっすぐな簪を1本挿している**(12/28)、**袖に事務用の黒い袖カバー**、**右手の指先に墨の汚れ**
 - 髪は「温かみのある焦げ茶」。九郎の真っ黒と見分けられるよう、黒にしないと明記
 - 美人・色っぽさ・クールビューティーに寄せない。22歳の地味で疲れた女性(10/29 に25歳から変更)
 - 九郎のシートで背景の場面が入ったため、無地の背景と場面なしを明記
@@ -122,7 +122,7 @@ She is NOT glamorous, NOT sexy, NOT a cool beauty, NOT a strict teacher type. An
 Personality: sarcastic and sharp-tongued, knows every rule and every loophole, chronically overworked; becomes perfectly polite and quietly frightening when drunk.
 Face: large round brown eyes with a slightly tired look, no dark circles under the eyes, round thin-framed glasses.
 Body: about 163 cm, average height and average build, slightly slouched posture from desk work.
-Hair: warm dark brown hair (clearly brown, NOT black), neatly tied up in a tight bun, held with exactly ONE plain straight wooden hairpin (kanzashi): a thin dark-brown wooden stick with smooth blunt ends, no ornament, no bristles.
+Hair: warm dark brown hair (clearly brown, NOT black), neatly tied up in a tight bun, held with exactly ONE straight black lacquered hairpin (kanzashi) with ONE small round vermilion bead at its outer tip, no other ornament, no bristles.
 Clothes: a plain muted kimono with a dark green haori and a light ash-gray hakama slightly short enough to show her white socks. Plain black leather loafers (no sneakers). No ID card, no lanyard.
 Include: full body front, side and back views with the same items in every view;
 expressions: sarcastic smirk, overworked and exhausted staring into space, cold smile while pointing out a loophole, perfectly polite but frightening with slightly flushed cheeks (drunk), calm and focused while writing;
@@ -151,5 +151,5 @@ Heights (very important): Tsugumi about 155 cm (the shortest), Shion about 163 c
 Keep each face and design exactly as in their own sheet. Do not mix faces or hairstyles between them.
 - Tsugumi: 17, short madder-red hair with a red cord, one hair ornament on the back of her own right side only, white and vermilion miko outfit, nothing at her waist, white sneakers, no earbuds. Dreamy expression, looking slightly off to the side.
 - Kurou: 18, skinny teenage boy with sloping shoulders, long jet-black hair (pure black) in a low ponytail, plain solid charcoal-black kimono with no pattern and no patches, plain black hakama, one ordinary katana in a black lacquered scabbard, worn traditional zori sandals with off-white tabi socks (no sneakers), empty hands. No phone. Soft rounded boyish face, sleepy mild deadpan expression, looking straight ahead.
-- Shion: 22, warm dark brown hair (clearly brown, not black) in a neat bun with one plain straight wooden hairpin (no ornament, no bristles), round glasses with large round brown eyes, dark green haori, light ash-gray hakama, white socks and black loafers, no ID card. Slightly tired, sarcastic small smile.
+- Shion: 22, warm dark brown hair (clearly brown, not black) in a neat bun with one straight black lacquered hairpin with one small round vermilion bead at its outer tip (no other ornament, no bristles), round glasses with large round brown eyes, dark green haori, light ash-gray hakama, white socks and black loafers, no ID card. Slightly tired, sarcastic small smile.
 ```
